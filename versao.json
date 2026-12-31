@@ -1,7 +1,7 @@
 {
-  "codigo": 16,
-  "nome": "0.8.3",
-  "novidades": "Procurar, ocultar e apagar ocorrências, com lixeira de 30 dias. A ocorrência nova já aparece no Kanthos para o COBOM preencher a ficha.",
+  "codigo": 17,
+  "nome": "0.8.4",
+  "novidades": "Pontos, áreas e trilhas mostram a data e a hora em que foram inseridos.",
   "tamanho": 26368243,
-  "sha256": "8799ca70b92f124f63712c6c573d641c440289e0287956ddcde4b430da91e3d4"
+  "sha256": "2e679fb41a364ddd2256c337de692591ad558ca43aeac3d0cef3da2ea110429f"
 }
