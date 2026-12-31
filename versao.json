@@ -1,7 +1,7 @@
 {
-  "codigo": 14,
-  "nome": "0.8.1",
-  "novidades": "Trilha: gravar ou importar arquivo na mesma tela. Perfil da vítima preenchido pela ficha.",
-  "tamanho": 26236899,
-  "sha256": "9e50237831580e5b4a96dd9ad7d855d737f04229b52bcd81d19612cd8974160c"
+  "codigo": 16,
+  "nome": "0.8.3",
+  "novidades": "Procurar, ocultar e apagar ocorrências, com lixeira de 30 dias. A ocorrência nova já aparece no Kanthos para o COBOM preencher a ficha.",
+  "tamanho": 26368243,
+  "sha256": "8799ca70b92f124f63712c6c573d641c440289e0287956ddcde4b430da91e3d4"
 }
