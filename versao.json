@@ -1,7 +1,7 @@
 {
-  "codigo": 17,
-  "nome": "0.8.4",
-  "novidades": "Pontos, áreas e trilhas mostram a data e a hora em que foram inseridos.",
-  "tamanho": 26368243,
-  "sha256": "2e679fb41a364ddd2256c337de692591ad558ca43aeac3d0cef3da2ea110429f"
+  "codigo": 18,
+  "nome": "0.8.5",
+  "novidades": "Gire o mapa com dois dedos. O botão N volta para o norte.",
+  "tamanho": 26368283,
+  "sha256": "3369076338bc855b20c5949bfcfc25714e1ab41742d5b8812af2898768204f71"
 }
