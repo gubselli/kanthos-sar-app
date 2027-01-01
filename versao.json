@@ -1,7 +1,7 @@
 {
-  "codigo": 19,
-  "nome": "0.8.6",
-  "novidades": "O mapa gira com o celular: toque no botão N, em cima do de centralizar.",
+  "codigo": 21,
+  "nome": "0.8.8",
+  "novidades": "Cada ficha tem um mapa só, criado sozinho. A ficha pode ser preenchida aqui e, com o PDF, abre sem sinal.",
   "tamanho": 26368279,
-  "sha256": "fe142987fd3e3b4c7c515b0e533619e35091a4785636c18d7dbbfb922524116f"
+  "sha256": "6ee4641a69564c050b18faffc33b3f2b72318faa0d2b423ccb5f069466ac4ef0"
 }
