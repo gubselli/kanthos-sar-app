@@ -1,7 +1,7 @@
 {
-  "codigo": 21,
-  "nome": "0.8.8",
-  "novidades": "Cada ficha tem um mapa só, criado sozinho. A ficha pode ser preenchida aqui e, com o PDF, abre sem sinal.",
-  "tamanho": 26368279,
-  "sha256": "6ee4641a69564c050b18faffc33b3f2b72318faa0d2b423ccb5f069466ac4ef0"
+  "codigo": 22,
+  "nome": "0.8.9",
+  "novidades": "Homem morto com 3 avisos e desligar deslizando, botão SOS no mapa, bipe de confirmação e teste do flash.",
+  "tamanho": 26368679,
+  "sha256": "1ad6ccbb1d961886b97bbd06f855d3824fa866f2ac6429867d49ece7e44f5dc0"
 }
